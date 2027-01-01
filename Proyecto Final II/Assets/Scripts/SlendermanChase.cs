@@ -81,6 +81,26 @@ public sealed class SlendermanChase : MonoBehaviour {
     }
   }
 
+  /*
+  private bool isChasing;
+
+  private void OnEnable() {
+    CardboardPlayer.InteractiveCollected += OnInteractiveCollected;
+  }
+
+  private void OnDisable() {
+    CardboardPlayer.InteractiveCollected -= OnInteractiveCollected;
+  }
+
+  private void OnInteractiveCollected(GameObject collectedObject) {
+    if (isChasing || collectedObject == null) return;
+
+    isChasing = true;
+    agent.isStopped = false;
+    UpdateDestination();
+  }
+  */
+
   private void UpdateDestination() {
     if (!agent.SetDestination(target.position) && !destinationWarningLogged) {
       Debug.LogWarning("Slenderman could not calculate a path to the Player.", this);
