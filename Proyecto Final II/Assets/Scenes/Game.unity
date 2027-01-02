@@ -415,6 +415,7 @@ GameObject:
   m_Component:
   - component: {fileID: 490146861}
   - component: {fileID: 490146862}
+  - component: {fileID: 490146863}
   m_Layer: 0
   m_Name: Environment
   m_TagString: Untagged
@@ -470,6 +471,20 @@ MonoBehaviour:
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 23800000, guid: c65820295b258354fa7d7489197c3258, type: 2}
   m_BuildHeightMesh: 0
+--- !u!114 &490146863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 490146860}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 876d699e73886af4592edca20830306e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnviromentalAudio
+  ambientClip: {fileID: 8300000, guid: 0468615e7c4c08e43b88c8464deb1320, type: 3}
+  ambientVolume: 0.12
 --- !u!1001 &490775786
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1225,6 +1240,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4061999138098054953, guid: c0ec2cd63f93487d92d6623d393c83ba, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1954830151}
+    - targetCorrespondingSourceObject: {fileID: 4061999138098054953, guid: c0ec2cd63f93487d92d6623d393c83ba, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1954830152}
+    - targetCorrespondingSourceObject: {fileID: 4061999138098054953, guid: c0ec2cd63f93487d92d6623d393c83ba, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1954830153}
     - targetCorrespondingSourceObject: {fileID: 7566848054601601579, guid: c0ec2cd63f93487d92d6623d393c83ba, type: 3}
       insertIndex: -1
       addedObject: {fileID: 600464994}
@@ -2273,7 +2294,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5952630281338997917, guid: 4700096aeb26ed04d811d314e5c593de, type: 3}
       propertyPath: walkAngle
-      value: 20
+      value: 25
       objectReference: {fileID: 0}
     - target: {fileID: 8568160604918876822, guid: 4700096aeb26ed04d811d314e5c593de, type: 3}
       propertyPath: m_ClearFlags
@@ -2708,11 +2729,11 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.5
-  m_Speed: 3.5
+  m_Speed: 2
   m_Acceleration: 2
   avoidancePriority: 50
   m_AngularSpeed: 60
-  m_StoppingDistance: 1.5
+  m_StoppingDistance: 3
   m_AutoTraverseOffMeshLink: 1
   m_AutoBraking: 1
   m_AutoRepath: 1
@@ -2731,9 +2752,36 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6da01245bc5f42da9e8fb5828b1d0a31, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SlendermanChase
+  m_EditorClassIdentifier: Assembly-CSharp::SlendermanController
   destinationRefreshInterval: 0.2
-  stoppingDistance: 1.5
+  stoppingDistance: 3
+--- !u!114 &1954830152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1954830146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b881bc245d526f41b9ffa68ea38330b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlendermanAnimator
+--- !u!114 &1954830153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1954830146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad5ef8440028461786ca16ce3780b2f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlendermanAudio
+  activationDistance: 30
+  maxVolume: 0.1
+  volumeFadeSpeed: 1.5
 --- !u!1001 &1992265013
 PrefabInstance:
   m_ObjectHideFlags: 0
